@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cove.png" width="100%" alt="Pikachu and a chick sharing a laptop by the sea at sunset">
+  <img src="./assets/sunset.png" width="100%" alt="Pikachu and a chick sharing a laptop by the sea at sunset">
 </p>
 
 <h3 align="center">✧　There are whole worlds in small things.　✧</h3>
@@ -29,7 +29,7 @@
 </details>
 
 <p align="center">
-  <img src="./assets/garden.png" width="92%" alt="Twelve pots, January to December 2026. More publicly visible active days grow a taller plant. Snapshot taken December 15."><br>
+  <img src="./assets/sprouts.png" width="92%" alt="Twelve pots, January to December 2026. More publicly visible active days grow a taller plant. Snapshot taken December 15."><br>
   <sub>one pot per month · active days through Dec 15, 2026</sub>
 </p>
 
